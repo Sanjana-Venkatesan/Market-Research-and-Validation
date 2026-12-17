@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veg-Mart project site</title>
+<meta name="claude:search" content="Project website for Veg-Mart, a restaurant-to-mandi vegetable procurement platform concept from a market research and validation course project in Hyderabad. Product-style landing page with an interactive supplier comparison mockup, problem, how it works, research method, tabbed data charts, market size, evidence table and team. Light, green and marigold, also known as a product concept or startup project site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Single light theme by choice. Layout: product landing site, 1120px container, dark-green hero band, light sections. */
+:root{color-scheme:light;--forest:#0d3b2c;--forest2:#14503c;--leaf:#2f9e6b;--mint:#dff3e8;--sun:#f6b73c;--sun2:#fde7b0;--chili:#d9472b;--bg:#f6f8f5;--card:#ffffff;--ink:#112019;--mute:#5b6b62;--line:#e2e8e2;
+--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'DM Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.015em}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.05;font-weight:800;margin-bottom:16px}
+h3{font-size:20px;line-height:1.2;font-weight:700;margin-bottom:6px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:88px 0 0}
+.kick{display:inline-block;font:500 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--leaf);background:var(--mint);padding:4px 12px;border-radius:99px;margin-bottom:16px}
+.sub{font-size:19px;color:var(--mute);max-width:56ch}
+.mono{font-family:var(--mono)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(13,59,44,.94);backdrop-filter:blur(8px);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:26px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:800 21px var(--display);text-decoration:none;margin-right:auto}
+.logo svg{width:28px;height:28px}
+nav .links{display:flex;gap:22px}
+nav .links a{font-size:15px;color:#cfe6da;text-decoration:none}
+nav .links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px var(--body);text-decoration:none;border-radius:99px;padding:12px 22px;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.sun{background:var(--sun);color:#2b1d00}
+.btn.ghost{border-color:#4d7d69;color:#fff}
+.btn.ghost:hover{border-color:#fff}
+nav .btn{padding:8px 18px;font-size:14px}
+@media(max-width:820px){nav .links{display:none}}
+</style>
+<nav aria-label="Primary"><div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#f6b73c"/><path d="M8 20c0-7 5-11 15-11 0 9-4 15-11 15-2 0-4-1-4-4z" fill="#0d3b2c"/><path d="M9 23c4-5 8-8 12-10" stroke="#f6b73c" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Veg-Mart</a>
+<div class="links"><a href="#problem">Problem</a><a href="#product">Product</a><a href="#research">Research</a><a href="#data">Data</a><a href="#team">Team</a></div>
+<a class="btn sun" href="#data">See the data</a>
+</div></nav>
+
+<style>
+.hero{background:radial-gradient(900px 500px at 85% 0,#1b6a4f 0,transparent 60%),var(--forest);color:#fff;padding:64px 0 96px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.hero .tagline{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:6px 14px;font-size:13.5px;color:#d6efe2;margin-bottom:22px}
+.hero .tagline i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:inline-block}
+.hero h1{font-size:clamp(42px,6.4vw,76px);line-height:.98;font-weight:800}
+.hero h1 span{color:var(--sun)}
+.hero p.lead{font-size:clamp(18px,2vw,21px);color:#cfe6da;margin:22px 0 30px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:34px;font-size:14.5px;color:#a9cdbb}
+.chips b{color:#fff;font-weight:700}
+/* product mockup */
+.app{background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.35);padding:16px;transform:rotate(1.2deg)}
+@media(max-width:900px){.app{transform:none}}
+.app .bar{display:flex;align-items:center;gap:6px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.app .bar i{width:10px;height:10px;border-radius:50%;background:#e5e9e5}
+.app .bar span{margin-left:10px;font:500 12px var(--mono);color:var(--mute)}
+.app .q{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 4px 10px}
+.app .q h3{font-size:18px;margin:0}
+.app .q small{color:var(--mute);font-size:13px}
+.seg{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}
+.seg button{font:600 13px var(--body);border:1px solid var(--line);background:#fff;color:var(--mute);border-radius:99px;padding:6px 14px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--forest);color:#fff;border-color:var(--forest)}
+.sup{display:grid;grid-template-columns:1fr auto auto;gap:4px 14px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;transition:background .2s}
+.sup.top{background:#f1faf4;border-color:#bfe3cf}
+.sup .nm{font-weight:700}
+.sup .meta{grid-column:1;font-size:12.5px;color:var(--mute)}
+.sup .pr{font:700 20px var(--display);text-align:right}
+.sup .pr small{font:400 12px var(--body);color:var(--mute)}
+.sup .rt{font:500 13px var(--mono)}
+.fl{display:inline-block;font:700 11px var(--body);border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:2px}
+.fl.g{background:var(--leaf);color:#fff}
+.fl.r{background:var(--chili);color:#fff}
+.app .foot{display:flex;justify-content:space-between;align-items:center;padding:8px 4px 2px;font-size:12px;color:var(--mute)}
+.app .order{background:var(--sun);color:#2b1d00;font:700 14px var(--body);border:0;border-radius:99px;padding:9px 18px;cursor:default}
+</style>
+<header class="hero" id="top"><div class="wrap">
+<div>
+<span class="tagline"><i></i>Market research and validation project · Hyderabad</span>
+<h1>One screen for every <span>vegetable order</span> your kitchen places.</h1>
+<p class="lead">Veg-Mart is a procurement platform concept that lets restaurants find mandi wholesalers, compare price and quality side by side, and place bulk orders without phone calls and WhatsApp threads.</p>
+<div class="cta"><a class="btn sun" href="#product">See the product idea</a><a class="btn ghost" href="#research">Read the research</a></div>
+<div class="chips"><span><b>2</b> restaurants visited</span><span><b>112</b> purchase lines analysed</span><span><b>9</b> KPIs</span></div>
+</div>
+<div class="app" aria-label="Interactive product mockup">
+<div class="bar"><i></i><i></i><i></i><span>veg-mart / compare</span></div>
+<div class="q"><h3>Tomato · 40 kg · tomorrow</h3><small>Illustrative values</small></div>
+<div class="seg" role="group" aria-label="Sort suppliers"><button aria-pressed="true" data-s="price">Lowest price</button><button aria-pressed="false" data-s="rating">Best rated</button><button aria-pressed="false" data-s="value">Best value</button></div>
+<div id="sups"></div>
+<div class="foot"><span>Rejection history and payment terms shown per supplier</span><button class="order" tabindex="-1">Place bulk order</button></div>
+</div>
+</div></header>
+
+<style>
+.stats{margin-top:-46px;position:relative;z-index:2}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgba(13,59,44,.1);overflow:hidden}
+.stats .grid>div{padding:24px 22px;border-right:1px solid var(--line)}
+.stats .grid>div:last-child{border-right:0}
+.stats .v{font:800 clamp(32px,4.2vw,46px)/1 var(--display);color:var(--forest)}
+.stats .v em{font-style:normal;color:var(--chili)}
+.stats .k{font-size:14.5px;color:var(--mute);margin-top:8px;line-height:1.4}
+@media(max-width:760px){.stats .grid{grid-template-columns:1fr 1fr}.stats .grid>div:nth-child(2){border-right:0}.stats .grid>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+.note{font-size:13.5px;color:var(--mute);margin:12px 4px 0}
+</style>
+<div class="stats"><div class="wrap">
+<div class="grid">
+<div><div class="v">54.5%</div><div class="k">of one kitchen's spend sits with a single supplier</div></div>
+<div><div class="v">47%</div><div class="k">of that supplier's wins were also the lowest quote</div></div>
+<div><div class="v">₹1,571</div><div class="k">left on the table at lowest quotes, 2.64% of spend</div></div>
+<div><div class="v">0.89%</div><div class="k">of produce rejected, every kilo from 2★ lines</div></div>
+</div>
+<p class="note">Dataset figures come from field observations plus synthetic data built on them. See <a href="#research"><u>how the data was built</u></a>.</p>
+</div></div>
+
+<style>
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:860px){.pains{grid-template-columns:1fr}}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.pain .ic{width:48px;height:48px;border-radius:12px;background:var(--sun2);display:grid;place-items:center;margin-bottom:16px}
+.pain .ic svg{width:26px;height:26px;stroke:#5a3b00;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pain p{color:var(--mute);margin:0;font-size:16px}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+.who li{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px;font-size:14.5px;color:var(--mute)}
+.who li.on{background:var(--forest);color:#fff;border-color:var(--forest)}
+</style>
+<section id="problem"><div class="wrap">
+<span class="kick">The problem</span>
+<h2>Buying vegetables for a restaurant still runs on phone calls and habit.</h2>
+<p class="sub">Kitchens buy fresh produce every day from several mandi wholesalers. Nothing connects finding a supplier, checking a price, placing the order and arranging delivery.</p>
+<div class="pains">
+<div class="pain"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h3>Phone calls to compare</h3><p>Prices are collected one supplier at a time, so comparing is slow and the cheapest option is easy to miss.</p></div>
+<div class="pain"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></div><h3>Orders buried in WhatsApp</h3><p>Requirements, quotes and changes live in chat threads, which makes purchasing inconsistent and hard to track.</p></div>
+<div class="pain"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg></div><h3>Daily mandi visits</h3><p>Suppliers are found through personal contacts and physical visits, so most buying defaults to the known supplier.</p></div>
+</div>
+<ul class="who" aria-label="Customer segments"><li class="on">Fine-dining restaurants · validated first</li><li>Casual dining</li><li>Cafés</li><li>Dhabas</li><li>Street food and small eateries</li><li>Cloud kitchens</li></ul>
+</div></section>
+
+<style>
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:900px){.pillars{grid-template-columns:1fr}}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pillar .shot{background:var(--mint);padding:18px;min-height:178px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.pillar .body{padding:22px}
+.pillar .tagc{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--leaf)}
+.pillar p{font-size:16px;color:var(--mute);margin:0 0 12px}
+.pillar small{display:block;border-top:1px dashed var(--line);padding-top:10px;font-size:13.5px;color:var(--mute)}
+.mini{background:#fff;border-radius:10px;padding:9px 12px;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;box-shadow:0 2px 0 rgba(13,59,44,.06)}
+.mini b{font-family:var(--display)}
+.mini.x{outline:2px solid var(--chili)}
+.pin{display:inline-block;width:10px;height:10px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--chili);margin-right:8px}
+.dots{display:flex;gap:4px}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--sun)}
+.dots i.o{background:#e5e9e5}
+</style>
+<section id="product"><div class="wrap">
+<span class="kick">The product idea</span>
+<h2>Digitalise by location, onboard local suppliers, compare on one screen.</h2>
+<p class="sub">Three moves, each tied to a problem measured in the research: cut cost, cut dependency, cut rejection.</p>
+<div class="pillars">
+<div class="pillar"><div class="shot">
+<div class="mini"><span><span class="pin"></span>Gachibowli</span><b>6 suppliers</b></div>
+<div class="mini"><span>Serves your area</span><b>₹ prices shown</b></div>
+<div class="mini"><span>Coriander quotes</span><b>₹26/kg gap</b></div>
+</div><div class="body"><span class="tagc">Cut cost</span><h3>Discover by location</h3><p>Restaurants see suppliers that serve their area and view prices before ordering.</p><small>Evidence: ₹1,571 potential saving; coriander quotes differ by ₹26.14/kg.</small></div></div>
+<div class="pillar"><div class="shot">
+<div class="mini"><span>Supplier A</span><div class="dots" aria-label="share"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="mini"><span>Supplier B</span><div class="dots"><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i></div></div>
+<div class="mini"><span>Supplier C</span><div class="dots"><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></div></div>
+</div><div class="body"><span class="tagc">Cut dependency</span><h3>Onboard local suppliers</h3><p>Several mandi wholesalers listed by serviceability, so no kitchen relies on one.</p><small>Evidence: one supplier holds 54.49% of spend.</small></div></div>
+<div class="pillar"><div class="shot">
+<div class="mini"><span>Supplier A · 4.5★</span><b>₹41</b></div>
+<div class="mini x"><span>Supplier C · 2★ <span class="fl r">Low rating</span></span><b>₹36</b></div>
+<div class="mini"><span>Rejection history</span><b>shown</b></div>
+</div><div class="body"><span class="tagc">Cut rejection</span><h3>Price and quality together</h3><p>Rating and rejection history sit beside price, with low ratings as an early warning.</p><small>Evidence: all 11.2 kg rejected came from 2★ lines.</small></div></div>
+</div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin-top:40px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:6%;right:6%;top:23px;height:2px;background:repeating-linear-gradient(90deg,var(--leaf) 0 8px,transparent 8px 16px)}
+.st{counter-increment:s;text-align:center;padding:0 6px;position:relative}
+.st::before{content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--forest);color:#fff;font:700 18px var(--display);margin:0 auto 14px;border:4px solid var(--bg)}
+.st h3{font-size:16px}
+.st p{font-size:14px;color:var(--mute);margin:0 auto;line-height:1.45}
+@media(max-width:980px){.steps{grid-template-columns:1fr;gap:6px}.steps::before{left:22px;right:auto;top:0;bottom:0;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--leaf) 0 8px,transparent 8px 16px)}.st{text-align:left;display:grid;grid-template-columns:46px 1fr;gap:0 16px;padding:10px 0}.st::before{margin:0;grid-row:span 2}.st p{margin:0}}
+</style>
+<section id="how"><div class="wrap">
+<span class="kick">How it works</span>
+<h2>Seven steps from choosing an area to scoring your suppliers.</h2>
+<div class="steps">
+<div class="st"><h3>Select location</h3><p>See suppliers that serve your area.</p></div>
+<div class="st"><h3>Add vegetables</h3><p>Daily or recurring needs and quantities.</p></div>
+<div class="st"><h3>Compare</h3><p>Price per kg, rating, rejections, terms, delivery.</p></div>
+<div class="st"><h3>Select supplier</h3><p>Choose on price and quality, not default.</p></div>
+<div class="st"><h3>Place bulk order</h3><p>The whole order, digitally.</p></div>
+<div class="st"><h3>Reorder</h3><p>Save frequent items for recurring buys.</p></div>
+<div class="st"><h3>Track quality</h3><p>Log received and rejected quantity and a rating.</p></div>
+</div>
+</div></section>
+
+<style>
+.research{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+@media(max-width:860px){.research{grid-template-columns:1fr}}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.rc .tagc{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--leaf)}
+.rc p{color:var(--mute);font-size:16px;margin:0}
+.scope{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:30px 0 0}
+.scope li{background:var(--mint);padding:11px 20px 11px 28px;font-weight:700;clip-path:polygon(0 0,calc(100% - 13px) 0,100% 50%,calc(100% - 13px) 100%,0 100%,13px 50%)}
+.scope li:first-child{padding-left:20px;clip-path:polygon(0 0,calc(100% - 13px) 0,100% 50%,calc(100% - 13px) 100%,0 100%)}
+.scope li:last-child{background:var(--sun)}
+.warn{display:flex;gap:16px;background:#fff6e6;border:1px solid #f1d395;border-radius:16px;padding:20px 22px;margin-top:16px}
+.warn svg{flex:none;width:28px;height:28px;stroke:#8a5a00;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.warn p{margin:0;font-size:16px;max-width:none}
+.market{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:860px){.market{grid-template-columns:1fr}}
+.mk{border-radius:16px;padding:22px;background:var(--card);border:1px solid var(--line)}
+.mk .v{font:800 clamp(30px,3.6vw,40px)/1 var(--display);color:var(--forest)}
+.mk p{color:var(--mute);font-size:15px;margin:8px 0 0}
+.mk:last-child{background:var(--forest);border-color:var(--forest)}
+.mk:last-child .v{color:var(--sun)}
+.mk:last-child p{color:#cfe6da}
+</style>
+<section id="research"><div class="wrap">
+<span class="kick">Research</span>
+<h2>We started with one kitchen, then checked whether its prices were unique.</h2>
+<p class="sub">Instead of surveying the whole market, we studied one real restaurant end to end and tested the key assumption at a second.</p>
+<ol class="scope" aria-label="Validation scope"><li>Hyderabad</li><li>Fine dining</li><li>Paradise</li><li>Gachibowli branch</li></ol>
+<div class="research">
+<div class="rc"><span class="tagc">Field visit 1</span><h3>Paradise, Gachibowli</h3><p>A structured questionnaire with the head chef, branch manager and cooks, covering supplier selection, price comparison, ordering, delivery, quality checks, rejections, payments and recurring purchases. We recorded pricing for frequently bought vegetables from Sri Sai Traders.</p></div>
+<div class="rc"><span class="tagc">Field visit 2</span><h3>Pista House, DLF</h3><p>We compared prices of commonly bought vegetables and found they differed across suppliers and restaurant contexts. That supported our assumption that the same vegetable carries different quotes depending on the seller.</p></div>
+</div>
+<div class="warn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg><p><b>How the dataset was built.</b> The restaurant showed us its records but did not let us take them away. We noted what was shared and generated synthetic data that follows the observed patterns: categories, quantities, supplier choice, quotes, prices, ratings, rejections and payment methods. It holds 112 purchase lines, 18 vegetables, 4 suppliers and 7 days. The figures on this site show the method and the shape of the problem, not audited numbers.</p></div>
+<h3 style="margin-top:56px;font-size:26px">Market size</h3>
+<div class="market">
+<div class="mk"><div class="v">₹9.5 lakh Cr</div><p>Commercial vegetable market, about US$100B, from roughly 220 million tonnes grown each year.</p></div>
+<div class="mk"><div class="v">₹5.69 lakh Cr</div><p>Indian food services market across 5 lakh or more restaurants.</p></div>
+<div class="mk"><div class="v">₹40,000 Cr</div><p>Estimated yearly restaurant vegetable and fruit procurement, from the project's sizing assumptions.</p></div>
+</div>
+</div></section>
+
+<style>
+.dash{display:grid;grid-template-columns:260px 1fr;gap:0;margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(13,59,44,.07)}
+@media(max-width:860px){.dash{grid-template-columns:1fr}}
+.tabs{background:#f1f5f1;padding:12px;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--line)}
+@media(max-width:860px){.tabs{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}}
+.tabs button{text-align:left;font:600 15px var(--body);color:var(--mute);background:transparent;border:0;border-radius:10px;padding:12px 14px;cursor:pointer;white-space:nowrap;display:flex;gap:10px;align-items:center}
+.tabs button span{font:500 11px var(--mono);color:var(--leaf)}
+.tabs button:hover{background:#e6ede6}
+.tabs button[aria-selected="true"]{background:var(--forest);color:#fff}
+.tabs button[aria-selected="true"] span{color:var(--sun)}
+.pane{padding:28px 30px}
+@media(max-width:560px){.pane{padding:22px 16px}}
+.pane h3{font-size:26px;line-height:1.15;margin-bottom:10px;max-width:22em}
+.pane .cap{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:20px 0 12px}
+.pane p{color:var(--mute);font-size:16px}
+.so{background:var(--mint);border-radius:12px;padding:14px 18px;font-size:15.5px;color:var(--forest);margin:18px 0 0}
+.so b{font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-right:8px;color:var(--leaf)}
+.hb{display:grid;gap:10px}
+.hr{display:grid;grid-template-columns:minmax(100px,170px) 1fr 72px;gap:12px;align-items:center;font-size:15px}
+.hr .tr{height:22px;background:#edf1ed;border-radius:6px;overflow:hidden}
+.hr .f{height:100%;background:var(--leaf);border-radius:6px;transition:width .6s ease}
+.hr.hot .f{background:var(--sun)}
+.hr .v{font:500 13.5px var(--mono);text-align:right}
+@media(max-width:560px){.hr{grid-template-columns:88px 1fr 60px;gap:8px;font-size:13.5px}}
+.cols{display:flex;align-items:flex-end;gap:10px;height:210px;border-bottom:2px solid var(--line);padding-top:10px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:5px;height:100%}
+.col .bx{width:100%;max-width:64px;background:var(--leaf);border-radius:6px 6px 0 0}
+.col.hot .bx{background:var(--sun)}
+.col .cv{font:500 12px var(--mono);color:var(--mute)}
+.cl{display:flex;gap:10px;margin-top:8px}
+.cl span{flex:1;text-align:center;font-size:13px;color:var(--mute)}
+.donut{display:flex;flex-wrap:wrap;gap:20px 36px;align-items:center}
+.donut svg{width:200px;height:200px;flex:none}
+.donut ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:15.5px;min-width:220px}
+.donut li{display:flex;gap:10px;align-items:center}
+.donut i{width:13px;height:13px;border-radius:4px;display:inline-block}
+.donut li b{font:500 13.5px var(--mono);margin-left:auto;padding-left:18px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:22px}
+.kp div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kp .v{font:800 24px/1 var(--display);color:var(--forest)}
+.kp .k{font-size:12.5px;color:var(--mute);margin-top:4px;line-height:1.3}
+</style>
+<section id="data"><div class="wrap">
+<span class="kick">Data</span>
+<h2>Nine KPIs turned field notes into numbers we could act on.</h2>
+<p class="sub">Pick a metric to see the chart, what it says, and what it means for the product.</p>
+<div class="dash">
+<div class="tabs" role="tablist" aria-label="Insights" id="tabs"></div>
+<div class="pane" id="pane" role="tabpanel"></div>
+</div>
+<div class="kp" style="margin-top:16px">
+<div><div class="v">₹47.15</div><div class="k">Weighted average price per kg</div></div>
+<div><div class="v">₹8.05</div><div class="k">Average supplier price gap per kg</div></div>
+<div><div class="v">4.26/5</div><div class="k">Overall average quality rating</div></div>
+<div><div class="v">11.2 kg</div><div class="k">Rejected of about 1,262 kg ordered</div></div>
+</div>
+</div></section>
+
+<style>
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:30px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15.5px}
+th,td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);background:#f1f5f1}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){font:500 13.5px var(--mono);color:var(--chili)}
+td:nth-child(3){font-weight:500}
+.mt{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:860px){.mt{grid-template-columns:1fr}}
+.mt>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.mt .tagc{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--leaf)}
+.mt .v{font:800 36px/1 var(--display);color:var(--forest);margin:8px 0 6px}
+.mt p{font-size:15px;color:var(--mute);margin:0}
+</style>
+<section id="evidence"><div class="wrap">
+<span class="kick">Evidence to feature</span>
+<h2>Every feature traces back to a problem we measured.</h2>
+<div class="tw"><table>
+<thead><tr><th>Problem</th><th>Evidence</th><th>Veg-Mart answer</th></tr></thead>
+<tbody>
+<tr><td>Prices are hard to compare</td><td>₹8.05/kg avg gap</td><td>Supplier prices on one screen</td></tr>
+<tr><td>Potential savings are missed</td><td>₹1,571 · 2.64%</td><td>Highlight the lowest available price</td></tr>
+<tr><td>High supplier dependency</td><td>54.49% one supplier</td><td>Onboard multiple local suppliers</td></tr>
+<tr><td>Quality issues cause rejection</td><td>11.2 kg · 0.89%</td><td>Show ratings and rejection history</td></tr>
+<tr><td>Low rating signals risk</td><td>All rejects from 2★</td><td>Use rating as a warning signal</td></tr>
+<tr><td>Weekend spend is higher</td><td>31.26% on Sat + Sun</td><td>Pre-booking and demand planning</td></tr>
+<tr><td>Credit is widely used</td><td>39.67% on 7-day credit</td><td>Payment terms and credit tracking</td></tr>
+<tr><td>Some items vary a lot</td><td>Coriander ₹26.14/kg</td><td>Flag high-variation vegetables</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:50px;font-size:26px">How success would be measured</h3>
+<p class="sub" style="font-size:16px">Baselines come from the dataset. Targets should be set only after real purchase records exist.</p>
+<div class="mt">
+<div><span class="tagc">Cut cost</span><div class="v">2.64%</div><p>Spend above the lowest available quote, as a share of total.</p></div>
+<div><span class="tagc">Cut dependency</span><div class="v">54.49%</div><p>Share of spend with the largest supplier.</p></div>
+<div><span class="tagc">Cut rejection</span><div class="v">0.89%</div><p>Rejected quantity as a share of ordered quantity.</p></div>
+</div>
+</div></section>
+
+<style>
+.refl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+@media(max-width:860px){.refl{grid-template-columns:1fr}}
+.refl>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.refl ul{margin:0;padding-left:18px;color:var(--mute);font-size:15.5px}
+.refl li{margin-bottom:6px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px}
+.pp{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.pp .av{width:46px;height:46px;border-radius:50%;background:var(--forest);color:var(--sun);display:grid;place-items:center;font:800 17px var(--display);flex:none}
+.pp b{display:block}
+.pp small{color:var(--mute);font-size:13.5px}
+footer{margin-top:96px;background:var(--forest);color:#cfe6da;padding:44px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
+footer .logo{color:#fff}
+footer small{margin-left:auto;font-size:14px}
+</style>
+<section id="team"><div class="wrap">
+<span class="kick">Reflection and team</span>
+<h2>What this project proves, and what it still needs.</h2>
+<div class="refl">
+<div><h3>Limits</h3><ul><li>One branch, one chain, one cross-check visit.</li><li>Synthetic data, so the KPIs are illustrative.</li><li>Wholesalers were not interviewed.</li></ul></div>
+<div><h3>Open question</h3><ul><li>Savings were 2.64% in the dataset. Is that enough to make a kitchen switch?</li><li>Dependency risk, quality and time saved may matter more. Worth testing.</li></ul></div>
+<div><h3>Next steps</h3><ul><li>Get real purchase records under an agreement.</li><li>Interview wholesalers on listing and quoting.</li><li>Test the comparison screen with chefs.</li><li>Decide revenue model and delivery.</li></ul></div>
+</div>
+<h3 style="margin-top:50px;font-size:26px">Team 7 · Market Research and Validation</h3>
+<div class="team">
+<div class="pp"><span class="av">PT</span><div><b>Paila Tejeswara Rao</b><small>Team member</small></div></div>
+<div class="pp"><span class="av">SV</span><div><b>Sanjana Venkatesan</b><small>Team member</small></div></div>
+<div class="pp"><span class="av">VJ</span><div><b>Vinit Jain</b><small>Team member</small></div></div>
+</div>
+<p class="note" style="margin-top:14px">Add your own role under your name before publishing.</p>
+</div></section>
+<footer><div class="wrap"><a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#f6b73c"/><path d="M8 20c0-7 5-11 15-11 0 9-4 15-11 15-2 0-4-1-4-4z" fill="#0d3b2c"/></svg>Veg-Mart</a><span>A market research and validation project · Hyderabad</span><small>Team 7</small></div></footer>
+
+<script>
+/* hero mockup: illustrative values only */
+var S=[{n:'Supplier A',p:38,r:4.3,rej:'0.4%',t:'7-day credit'},{n:'Supplier B',p:41,r:4.5,rej:'0.2%',t:'UPI'},{n:'Supplier C',p:36,r:2.0,rej:'6.0%',t:'Cash'}];
+S.forEach(function(s){s.v=s.r/s.p*(1-parseFloat(s.rej)/100)});
+var mode='price',box=document.getElementById('sups');
+function drawSup(){var a=S.slice().sort(function(x,y){return mode==='price'?x.p-y.p:mode==='rating'?y.r-x.r:y.v-x.v});
+box.innerHTML='';a.forEach(function(s,i){var d=document.createElement('div');d.className='sup'+(i===0?' top':'');
+var flag=s.r<=2.5?'<span class="fl r">Low rating</span>':(i===0?'<span class="fl g">'+(mode==='price'?'Lowest price':mode==='rating'?'Best rated':'Best value')+'</span>':'');
+d.innerHTML='<div class="nm">'+s.n+flag+'</div><div class="rt">'+s.r.toFixed(1)+'★</div><div class="pr">₹'+s.p+'<small>/kg</small></div><div class="meta">Rejections '+s.rej+' · '+s.t+'</div>';box.appendChild(d)})}
+document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.s;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});drawSup()})});
+drawSup();
+
+/* charts */
+function bars(rows,o){o=o||{};var m=Math.max.apply(null,rows.map(function(r){return r[1]}))*(o.scale||1);
+return '<div class="hb">'+rows.map(function(r,i){return '<div class="hr'+(i===0&&!o.nohot?' hot':'')+'"><span>'+r[0]+'</span><div class="tr"><div class="f" style="width:'+(r[1]/m*100)+'%"></div></div><span class="v">'+(o.pre||'')+r[1].toFixed(o.dp==null?2:o.dp)+(o.suf||'')+'</span></div>'}).join('')+'</div>'}
+function donut(rows,cols,c){var R=70,C=2*Math.PI*R,off=0,s='<div class="donut"><svg viewBox="0 0 200 200" role="img" aria-label="Donut chart"><g transform="rotate(-90 100 100)"><circle cx="100" cy="100" r="'+R+'" fill="none" stroke="#edf1ed" stroke-width="30"/>';
+rows.forEach(function(r,i){var l=r[1]/100*C;s+='<circle cx="100" cy="100" r="'+R+'" fill="none" stroke="'+cols[i]+'" stroke-width="30" stroke-dasharray="'+l+' '+(C-l)+'" stroke-dashoffset="'+(-off)+'"/>';off+=l});
+s+='</g><text x="100" y="98" text-anchor="middle" fill="#0d3b2c" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="30">'+c[0]+'</text><text x="100" y="118" text-anchor="middle" fill="#5b6b62" font-family="DM Sans,sans-serif" font-size="12">'+c[1]+'</text></svg><ul>';
+rows.forEach(function(r,i){s+='<li><i style="background:'+cols[i]+'"></i><span>'+r[0]+'</span><b>'+r[1].toFixed(2)+'%</b></li>'});return s+'</ul></div>'}
+function days(){var d=[['Mon',13.44],['Tue',13.82],['Wed',13.29],['Thu',13.59],['Fri',14.61],['Sat',15.46],['Sun',15.80]];
+return '<div class="cols">'+d.map(function(x){return '<div class="col'+(x[0]==='Sat'||x[0]==='Sun'?' hot':'')+'"><span class="cv">'+x[1].toFixed(2)+'</span><div class="bx" style="height:'+(x[1]/16*82)+'%"></div></div>'}).join('')+'</div><div class="cl">'+d.map(function(x){return '<span>'+x[0]+'</span>'}).join('')+'</div>'}
+var T=[
+{k:'Dependency',t:'One supplier does more than half the business.',p:'Sri Sai Traders accounts for 54.49% of spend and 60 of 112 line items. A price rise, quality problem or supply gap there reaches most of the kitchen\'s buying.',c:'Share of total spend by supplier · KPI 4',h:bars([['Sri Sai Traders',54.49],['Gudimalkapur Fresh',22.27],['Venkateswara Veg',11.78],['Monda Market Agro',11.47]],{suf:'%'}),s:'Show several local suppliers per vegetable so switching takes a click.'},
+{k:'Savings',t:'Orders do not always go to the cheapest quote.',p:'The three smaller suppliers won only when cheapest. Sri Sai Traders won many orders while another supplier quoted lower, and was cheapest in just 47% of its wins. Buying every line at the lowest quote would have saved ₹1,571, or 2.64% of spend.',c:'Potential saving by vegetable, top five (₹) · KPI 3',h:bars([['Potato',262.10],['Tomato',261.10],['Capsicum (green)',151.50],['Drumstick',115.60],['Brinjal',111.60]],{pre:'₹'}),s:'Flag the lowest price per line. At 2.64%, price comparison is the hook rather than the whole value case.'},
+{k:'Price gaps',t:'Some vegetables swing far more between suppliers.',p:'Coriander shows the widest gap at ₹26.14/kg, against an average price of ₹74.52/kg. Garlic (₹150.64/kg) and ginger (₹137.35/kg) are the costliest lines.',c:'Supplier price variation, top five (₹/kg) · KPI 2',h:bars([['Coriander',26.14],['Mint',13.67],['Ginger',11.00],['Green chilli',10.86],['Drumstick',10.14]],{pre:'₹'}),s:'Highlight high-variation items, where a second quote pays off most.'},
+{k:'Quality',t:'A 2-out-of-5 rating is a warning signal.',p:'All 11.2 kg of rejected produce came from the 7 line items rated 2 out of 5. The biggest supplier is not the best rated: Sri Sai Traders is 4.27, Venkateswara Vegetables is 4.29.',c:'Rejection rate by vegetable, top six · KPI 5',h:bars([['Carrot',6.09],['Ladyfinger',3.96],['Mint',3.94],['Cabbage',3.24],['Brinjal',2.60],['Garlic',1.61]],{suf:'%'}),s:'Show rating and rejection history before checkout.'},
+{k:'Categories',t:'Two categories make up almost 90% of the basket.',p:'Fruit vegetables and root and bulb vegetables together are 88.96% of spend. Herbs and leafy vegetables are about 5% each.',c:'Spend share by category · KPI 7',h:donut([['Fruit veg',49.23],['Root / bulb',39.73],['Herb',5.80],['Leafy',5.24]],['#f6b73c','#2f9e6b','#0d3b2c','#b9c9bf'],['88.96%','top two']),s:'Supplier coverage and pricing for these two categories decide day-one usefulness.'},
+{k:'Weekdays',t:'Weekends carry a heavier load.',p:'Saturday and Sunday are 2 of 7 days but 31.26% of weekly spend. Sunday peaks at 15.80%.',c:'Share of weekly spend by day (%) · KPI 8',h:days(),s:'Support pre-booking and recurring orders so weekend demand is planned.'},
+{k:'Payments',t:'Credit is part of how kitchens buy.',p:'39.67% of spend runs on 7-day credit, 50.57% on UPI and 9.76% on cash.',c:'Spend share by payment mode · KPI 9',h:donut([['UPI',50.57],['7-day credit',39.67],['Cash',9.76]],['#2f9e6b','#f6b73c','#0d3b2c'],['39.67%','on credit']),s:'Put payment terms inside the supplier comparison and track credit digitally.'},
+{k:'Supplier value',t:'Value is price, quality and rejections together.',p:'Score = quality rating ÷ average purchase price × (1 − rejection rate). Gudimalkapur Fresh Supply ranks highest, so ranking on more than price changes the order.',c:'Supplier value score',h:bars([['Gudimalkapur Fresh',0.100],['Monda Market Agro',0.090],['Sri Sai Traders',0.087],['Venkateswara Veg',0.081]],{dp:3}),s:'Show a combined score next to price so the cheapest tag is not the only signal.'}
+];
+var tabs=document.getElementById('tabs'),pane=document.getElementById('pane');
+function show(i){[].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i)});var d=T[i];
+pane.innerHTML='<h3>'+d.t+'</h3><p>'+d.p+'</p><div class="cap">'+d.c+'</div>'+d.h+'<p class="so"><b>So what</b>'+d.s+'</p>'}
+T.forEach(function(d,i){var b=document.createElement('button');b.setAttribute('role','tab');b.innerHTML='<span>0'+(i+1)+'</span>'+d.k;b.addEventListener('click',function(){show(i)});tabs.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>
