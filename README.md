@@ -117,4 +117,4 @@ Baselines come from the dataset. Targets should be set once real purchase record
 
 ## Website
 
-This repository contains a single-page project website, `index.html`, presenting the project: an interactive supplier comparison mockup, the research, and a tabbed dashboard of the KPI charts. It is a static file with no build step; open it in a browser or host it on any static host such as GitHub Pages. Values shown in the product mockups are illustrative and are not taken from the dataset.
+This repository contains a single-page project website, `website.html`, presenting the project: an interactive supplier comparison mockup, the research, and a tabbed dashboard of the KPI charts. It is a static file with no build step; open it in a browser or host it on any static host such as GitHub Pages. Values shown in the product mockups are illustrative and are not taken from the dataset.
